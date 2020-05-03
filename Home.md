@@ -1,14 +1,13 @@
 Welcome to the Project2Game wiki!
 technologies used:
 * Javascript
-* HTML
-* handlebars
-* Node.JS
-* Socket.IO
-* MDBootstrap
+*  HTML
+*  Node.JS
+*  Socket.IO
+* Express
+
 
 to be used:
 * MySql
-* Passport
-* sequelize
+* handlebars
 
