@@ -5,6 +5,7 @@ technologies used:
 *  Node.JS
 *  Socket.IO
 * Express
+* MDBootstrap
 
 
 to be used:
