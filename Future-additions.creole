@@ -1,0 +1,6 @@
+* Database to add drawings to storage and display
+* Use of Avatar API to generate a an avatar picture for player.
+* Use of a drawing API like The Quick Draw Dataset https://quickdraw.withgoogle.com/data
+* Add a video chat for players to interact
+* More game and chat rooms
+* Add a drawing tools API for drawer to use(larger brushes, more colors in pallet, eraser)
