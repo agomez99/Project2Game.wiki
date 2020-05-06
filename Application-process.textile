@@ -1,5 +1,5 @@
  process:
-*  We first created a HTML to hold canvas
+*  We first created a HTML and used Canvas API to use Javascript to use the canvas element.
 *  Learned to write out mouse functions to draw out to canvas
 *  Socket.IO connection were then added to enable real time, bi-directional communication between web clients and server.
 *  Pseudo code the sockets to handle the game flow
