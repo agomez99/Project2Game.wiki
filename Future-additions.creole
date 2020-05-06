@@ -4,3 +4,4 @@
 * Add a video chat for players to interact
 * More game and chat rooms
 * Add a drawing tools API for drawer to use(larger brushes, more colors in pallet, eraser)
+* Add timer with point system with high score display.
